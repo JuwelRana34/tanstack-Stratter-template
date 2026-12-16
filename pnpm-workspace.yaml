@@ -1,0 +1,14 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+allowBuilds:
+  better-sqlite3: false
+  esbuild: true
+  lightningcss: true
+  sharp: true
+  workerd: true
+minimumReleaseAgeExclude:
+  - '@tanstack/query-core@5.108.5'
+  - '@tanstack/query-devtools@5.108.5'
+  - '@tanstack/react-query-devtools@5.108.5'
+  - '@tanstack/react-query@5.108.5'
